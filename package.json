@@ -1,0 +1,35 @@
+{
+  "name": "qs-ling-orahako-plugins",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Community Orahako plugins maintained by QS-Ling (YUNA 4-skin theme & Campus Charge).",
+  "packageManager": "pnpm@12.14.0+sha512.c18ba6d87993d3d164cb5e8948f32b2c06ee854487e06cd8d86781342fb3e5bb4634367034711e86802baa9c37bea906ce1929ad08d70884c97d801df13389a6",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "build": "node scripts/build-plugins.mjs",
+    "build:plugin": "node scripts/build-plugins.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@orahako/sdk": "^0.1.2",
+    "@orahako/ui-primitives": "^0.1.2",
+    "lucide-react": "^1.17.0",
+    "react": "^19.2.6",
+    "sonner": "^2.0.7",
+    "zustand": "^5.0.13"
+  },
+  "devDependencies": {
+    "@orahako/cli": "^0.1.2",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "postcss": "^8.5.15",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.11"
+  }
+}
