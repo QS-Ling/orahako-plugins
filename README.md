@@ -26,10 +26,10 @@ pnpm build:plugin -- community.campus-charge
 
 ## 发布到 Orahako 插件市场
 
-本仓库与 [`Youwenqwq/orahako-plugin-registry`](https://github.com/Youwenqwq/orahako-plugin-registry) 的声明式源码构建流程对接，无需向 registry 提交 `.zip` 二进制文件：
+本仓库与 [`orahako-community/plugin-registry`](https://github.com/orahako-community/plugin-registry) 的声明式源码构建流程对接，无需向 registry 提交 `.zip` 二进制文件：
 
 1. 修改插件代码并在对应 `manifest.json` 中递增 `version`，提交并推送到 `QS-Ling/orahako-plugins`（建议打 tag，例如 `community.theme.yuna@1.2.3` 或 `community.campus-charge@1.0.3`）。
-2. 在 `orahako-plugin-registry` 仓库切出新分支并运行 `ingest:source`：
+2. 在 `plugin-registry` 仓库切出新分支并运行 `ingest:source`：
 
 ```sh
 # 发布主题插件
@@ -47,4 +47,4 @@ pnpm run ingest:source \
   --changelog "更新说明"
 ```
 
-3. 向 `Youwenqwq/orahako-plugin-registry` 提交 Pull Request。CI 会自动拉取对应 `sourceRef` 源码构建、校验 SHA-256 与权限变更；PR 合并后会自动发布到 GitHub Immutable Releases 与 Cloudflare R2 镜像，并同步市场索引。
+3. 向 `orahako-community/plugin-registry` 提交 Pull Request。CI 会自动拉取对应 `sourceRef` 源码构建、校验 SHA-256 与权限变更；PR 合并后会自动发布到 GitHub Immutable Releases 与 Cloudflare R2 镜像，并同步市场索引。
