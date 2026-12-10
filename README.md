@@ -8,6 +8,7 @@
 | --- | --- | --- | --- |
 | `plugins/theme-yuna` | `community.theme.yuna` | theme | YUNA 四皮肤主题（102 / 明日方舟 / 红魔馆 / 红魔馆 2.0） |
 | `plugins/campus-charge` | `community.campus-charge` | feature | 校园充电（仅限东区 A01–A20 充电桩空闲端口查询与收藏） |
+| [皮肤管理](plugins/appearance-library) | `community.appearance-library` | feature | 按插件集中切换皮肤和外壳 |
 
 ## 本地开发与验证
 
@@ -20,6 +21,7 @@ pnpm test
 pnpm build                                        # 构建全部插件
 pnpm build:plugin -- community.theme.yuna         # 构建单个插件
 pnpm build:plugin -- community.campus-charge
+pnpm build:plugin -- community.appearance-library
 ```
 
 构建产物输出到 `artifacts/<plugin-id>-<version>.zip`（已 gitignore）。
